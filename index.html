@@ -1,241 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHAMS AL MARAR TECHNICAL CLEANING L.L.C | SMTC</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        :root {
-            --primary-navy: #0a2540;
-            --secondary-blue: #1d4ed8;
-            --light-bg: #f8fafc;
-            --white: #ffffff;
-            --text-dark: #1e293b;
-            --text-muted: #64748b;
-            --border-color: #e2e8f0;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHAMS AL MARAR TECHNICAL CLEANING L.L.C | SMTC</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--navy:#0a2540;--blue:#1d4ed8;--bg:#f8fafc;--white:#ffffff;--dark:#1e293b;--muted:#64748b;--border:#e2e8f0}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--dark);line-height:1.6}
+.top-bar{background:var(--navy);color:var(--white);padding:10px 5%;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.top-bar a{color:var(--white);text-decoration:none;margin-right:18px}
+.top-bar i{color:#60a5fa;margin-right:6px}
+header{background:var(--white);box-shadow:0 2px 15px rgba(0,0,0,.06);position:sticky;top:0;z-index:1000;padding:15px 5%;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-badge{background:linear-gradient(135deg,var(--navy),var(--blue));color:var(--white);font-weight:800;font-size:1.35rem;padding:10px 14px;border-radius:8px;letter-spacing:1px}
+.brand-text h1{font-size:1.05rem;font-weight:800;color:var(--navy);line-height:1.2}
+.brand-text span{font-size:.75rem;font-weight:600;color:var(--blue)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;color:var(--dark);font-weight:600;font-size:.95rem}
+.nav-cta{background:var(--blue);color:var(--white)!important;padding:10px 18px;border-radius:6px}
+.hero{background:linear-gradient(135deg,rgba(10,37,64,.95),rgba(29,78,216,.88));color:var(--white);padding:85px 5%;text-align:center}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.15);padding:6px 16px;border-radius:50px;font-size:.82rem;font-weight:600;margin-bottom:18px;border:1px solid rgba(255,255,255,.25)}
+.hero h2{font-size:2.4rem;font-weight:800;max-width:850px;margin:0 auto 16px;line-height:1.2}
+.hero p{font-size:1.05rem;max-width:680px;margin:0 auto 30px;color:#e2e8f0}
+.hero-buttons{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:8px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:10px;cursor:pointer;border:none;font-size:1rem}
+.btn-wa{background:#16a34a;color:var(--white)}
+.btn-white{background:var(--white);color:var(--navy)}
+section{padding:70px 5%}
+.sec-head{text-align:center;max-width:700px;margin:0 auto 45px}
+.sec-head span{color:var(--blue);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:1.5px}
+.sec-head h3{font-size:1.95rem;color:var(--navy);margin-top:6px;font-weight:800}
+.sec-head p{color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;max-width:1200px;margin:0 auto}
+.card{background:var(--white);padding:25px;border-radius:12px;border:1px solid var(--border);box-shadow:0 4px 12px rgba(0,0,0,.03);display:flex;align-items:flex-start;gap:16px}
+.icon{background:#eff6ff;color:var(--blue);min-width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.25rem}
+.card h4{font-size:1.02rem;font-weight:700;color:var(--navy);margin-bottom:5px}
+.card p{font-size:.88rem;color:var(--muted)}
+.about{background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.about-box{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.about-box h3{font-size:1.9rem;color:var(--navy);margin-bottom:14px;font-weight:800}
+.about-box p{color:var(--muted);margin-bottom:16px}
+.dir-card{background:linear-gradient(135deg,var(--navy),#1e3a8a);color:var(--white);padding:32px;border-radius:16px;box-shadow:0 15px 30px rgba(10,37,64,.2)}
+.tag{background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.75rem;font-weight:600;display:inline-block;margin-bottom:14px}
+.dir-card h4{font-size:1.55rem;font-weight:800}
+.role{color:#93c5fd;font-weight:600;margin-bottom:20px;display:block}
+.dir-list{list-style:none;border-top:1px solid rgba(255,255,255,.15);padding-top:16px}
+.dir-list li{margin-bottom:11px;display:flex;align-items:center;gap:10px;font-size:.93rem}
+.dir-list a{color:var(--white);text-decoration:none}
+.contact-box{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:35px;background:var(--white);padding:35px;border-radius:16px;border:1px solid var(--border)}
+.c-item{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}
+.c-item i{background:#eff6ff;color:var(--blue);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+form input,form select,form textarea{width:100%;padding:12px 14px;margin-bottom:14px;border:1px solid var(--border);border-radius:8px;font-size:.95rem}
+.sub-btn{width:100%;background:var(--navy);color:var(--white);justify-content:center}
+.float-wa{position:fixed;bottom:22px;right:22px;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 6px 18px rgba(37,211,102,.4);z-index:999;text-decoration:none}
+footer{background:var(--navy);color:#cbd5e1;text-align:center;padding:30px 5%;font-size:.88rem}
+@media(max-width:850px){nav a:not(.nav-cta){display:none}.hero h2{font-size:1.85rem}.about-box,.contact-box{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
+<div class="top-bar">
+  <div>
+    <a href="tel:+971569224847"><i class="fas fa-phone-alt"></i> +971 56 9224847</a>
+    <a href="mailto:samtco2015@gmail.com"><i class="fas fa-envelope"></i> samtco2015@gmail.com</a>
+  </div>
+  <div><span><i class="fas fa-map-marker-alt"></i> P.O. Box: 21150, UAE</span></div>
+</div>
 
-        body {
-            background-color: var(--light-bg);
-            color: var(--text-dark);
-            line-height: 1.6;
-        }
+<header>
+  <a href="#" class="brand">
+    <div class="logo-badge">SMTC</div>
+    <div class="brand-text">
+      <h1>SHAMS AL MARAR</h1>
+      <span>TECHNICAL CLEANING L.L.C</span>
+    </div>
+  </a>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/971569224847" target="_blank" class="nav-cta"><i class="fab fa-whatsapp"></i> Get Quote</a>
+  </nav>
+</header>
 
-        /* Top Contact Bar */
-        .top-bar {
-            background-color: var(--primary-navy);
-            color: var(--white);
-            padding: 10px 5%;
-            font-size: 0.85rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+<section class="hero">
+  <div class="hero-badge">TRUSTED TECHNICAL & CONTRACTING EXPERTS</div>
+  <h2>SHAMS AL MARAR TECHNICAL CLEANING L.L.C</h2>
+  <p>Complete MEP, HVAC, Civil Maintenance, Interior Fit-Out, and Professional Building Cleaning Services under one roof.</p>
+  <div class="hero-buttons">
+    <a href="https://wa.me/971569224847?text=Hello%20SMTC,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+    <a href="#services" class="btn btn-white"><i class="fas fa-th-list"></i> Explore Services</a>
+  </div>
+</section>
 
-        .top-bar a {
-            color: var(--white);
-            text-decoration: none;
-            margin-right: 18px;
-            transition: color 0.3s;
-        }
+<section id="services">
+  <div class="sec-head">
+    <span>What We Do</span>
+    <h3>Our Specialized Services</h3>
+    <p>Delivering high-standard installation, maintenance, and contracting solutions for residential and commercial properties.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon"><i class="fas fa-snowflake"></i></div><div><h4>Air-Conditioning, Ventilations & Air Filtration Systems</h4><p>Complete HVAC installation, ducting, air filtration setup, and preventive maintenance.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-cogs"></i></div><div><h4>Electromechanical Equipment Installation & Maintenance</h4><p>Professional setup, troubleshooting, and servicing of electromechanical systems.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-faucet"></i></div><div><h4>Plumbing & Sanitary Contracting</h4><p>Reliable water supply piping, drainage systems, and sanitary ware installation.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-border-all"></i></div><div><h4>Floor and Wall Tiling Works</h4><p>Precision ceramic, porcelain, marble, and granite tiling for floors and walls.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-paint-roller"></i></div><div><h4>Painting Contracting</h4><p>Interior and exterior decorative and protective painting finishes.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-hammer"></i></div><div><h4>Carpentry & Flooring Contracting</h4><p>Custom woodwork, doors, cabinets, and durable wooden/vinyl flooring solutions.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-scroll"></i></div><div><h4>Wall Paper Fixing</h4><p>Seamless decorative wallpaper installation for modern offices and homes.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-layer-group"></i></div><div><h4>Partitions & False Ceilings Contracting</h4><p>Gypsum board partitions, acoustic ceilings, and modern ceiling designs.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-trowel-bricks"></i></div><div><h4>Plaster & Cladding Works</h4><p>Smooth wall plastering and durable exterior/interior cladding installations.</p></div></div>
+    <div class="card"><div class="icon"><i class="fas fa-broom"></i></div><div><h4>Building Cleaning Services</h4><p>Deep cleaning and regular maintenance for commercial towers, villas, and facilities.</p></div></div>
+  </div>
+</section>
 
-        .top-bar a:hover {
-            color: #93c5fd;
-        }
+<section id="about" class="about">
+  <div class="about-box">
+    <div>
+      <h3>Committed to Quality, Safety & Reliability</h3>
+      <p><strong>SHAMS AL MARAR TECHNICAL CLEANING L.L.C (SMTC)</strong> provides end-to-end technical contracting and facility maintenance services. From complex HVAC and electromechanical projects to fine interior finishes and building cleaning, our skilled team ensures timely execution and lasting results.</p>
+      <p>Whether you need a one-time renovation or an Annual Maintenance Contract (AMC), we stand ready to support your project with professionalism.</p>
+    </div>
+    <div class="dir-card">
+      <span class="tag">COMPANY LEADERSHIP</span>
+      <h4>Khan Muhammad</h4>
+      <span class="role">Managing Director</span>
+      <ul class="dir-list">
+        <li><i class="fas fa-building"></i> SHAMS AL MARAR TECHNICAL CLEANING L.L.C</li>
+        <li><i class="fas fa-phone"></i> <a href="tel:+971569224847">+971 56 9224847</a></li>
+        <li><i class="fas fa-envelope"></i> <a href="mailto:samtco2015@gmail.com">samtco2015@gmail.com</a></li>
+        <li><i class="fas fa-map-pin"></i> P.O. Box: 21150</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-        .top-bar i {
-            color: #60a5fa;
-            margin-right: 6px;
-        }
+<section id="contact">
+  <div class="sec-head">
+    <span>Get In Touch</span>
+    <h3>Request a Free Consultation or Quote</h3>
+    <p>Reach out directly via phone, WhatsApp, or send us your project details below.</p>
+  </div>
+  <div class="contact-box">
+    <div>
+      <div class="c-item"><i class="fas fa-phone-volume"></i><div><h4>Direct Mobile / WhatsApp</h4><p><a href="tel:+971569224847" style="color:var(--dark);text-decoration:none;font-weight:600">+971 56 9224847</a></p></div></div>
+      <div class="c-item"><i class="fas fa-envelope-open-text"></i><div><h4>Email Address</h4><p><a href="mailto:samtco2015@gmail.com" style="color:var(--dark);text-decoration:none;font-weight:600">samtco2015@gmail.com</a></p></div></div>
+      <div class="c-item"><i class="fas fa-mail-bulk"></i><div><h4>Postal Address</h4><p>P.O. Box: 21150, United Arab Emirates</p></div></div>
+    </div>
+    <form onsubmit="sendWA(event)">
+      <input type="text" id="cName" placeholder="Your Full Name" required>
+      <input type="tel" id="cPhone" placeholder="Your Phone Number" required>
+      <select id="cService" required>
+        <option value="">Select Required Service</option>
+        <option>Air-Conditioning, Ventilations & Air Filtration</option>
+        <option>Electromechanical Equipment Installation & Maintenance</option>
+        <option>Plumbing & Sanitary Contracting</option>
+        <option>Floor and Wall Tiling Works</option>
+        <option>Painting Contracting</option>
+        <option>Carpentry & Flooring Contracting</option>
+        <option>Wall Paper Fixing</option>
+        <option>Partitions & False Ceilings Contracting</option>
+        <option>Plaster & Cladding Works</option>
+        <option>Building Cleaning Services</option>
+      </select>
+      <textarea id="cMsg" rows="3" placeholder="Briefly describe your project..."></textarea>
+      <button type="submit" class="btn sub-btn"><i class="fab fa-whatsapp"></i> Send Inquiry via WhatsApp</button>
+    </form>
+  </div>
+</section>
 
-        /* Navigation */
-        header {
-            background-color: var(--white);
-            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            padding: 15px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+<footer>
+  <p>&copy; 2026 <strong style="color:#fff">SHAMS AL MARAR TECHNICAL CLEANING L.L.C (SMTC)</strong>. All Rights Reserved.</p>
+  <p style="margin-top:6px;font-size:.8rem">P.O. Box: 21150 | Tel: +971 56 9224847 | Email: samtco2015@gmail.com</p>
+</footer>
 
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
+<a href="https://wa.me/971569224847" target="_blank" class="float-wa" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
 
-        .logo-badge {
-            background: linear-gradient(135deg, var(--primary-navy), var(--secondary-blue));
-            color: var(--white);
-            font-weight: 800;
-            font-size: 1.4rem;
-            padding: 10px 14px;
-            border-radius: 8px;
-            letter-spacing: 1px;
-            box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
-        }
-
-        .brand-text h1 {
-            font-size: 1.05rem;
-            font-weight: 800;
-            color: var(--primary-navy);
-            line-height: 1.2;
-        }
-
-        .brand-text span {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--secondary-blue);
-            letter-spacing: 0.5px;
-        }
-
-        nav {
-            display: flex;
-            gap: 25px;
-            align-items: center;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: var(--secondary-blue);
-        }
-
-        .nav-cta {
-            background-color: var(--secondary-blue);
-            color: var(--white) !important;
-            padding: 10px 20px;
-            border-radius: 6px;
-            transition: background 0.3s;
-        }
-
-        .nav-cta:hover {
-            background-color: var(--primary-navy);
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, rgba(10, 37, 64, 0.94), rgba(29, 78, 216, 0.88)),
-                        url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-            color: var(--white);
-            padding: 95px 5%;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero-badge {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(5px);
-            padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-        }
-
-        .hero h2 {
-            font-size: 2.6rem;
-            font-weight: 800;
-            max-width: 850px;
-            margin: 0 auto 18px;
-            line-height: 1.2;
-        }
-
-        .hero p {
-            font-size: 1.1rem;
-            max-width: 700px;
-            margin: 0 auto 35px;
-            color: #e2e8f0;
-        }
-
-        .hero-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 14px 28px;
-            border-radius: 8px;
-            font-weight: 700;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            transition: transform 0.2s, box-shadow 0.2s;
-            cursor: pointer;
-            border: none;
-            font-size: 1rem;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        .btn-whatsapp {
-            background-color: #16a34a;
-            color: var(--white);
-        }
-
-        .btn-primary {
-            background-color: var(--white);
-            color: var(--primary-navy);
-        }
-
-        /* Section Common */
-        section {
-            padding: 75px 5%;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 50px;
-        }
-
-        .section-header span {
-            color: var(--secondary-blue);
-            font-weight: 700;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-        }
-
-        .section-header h3 {
-            font-size: 2rem;
-            color: var(--primary-navy);
-            margin-top: 8px;
-            font-weight: 800;
-        }
-
-        .
+<script>
+function sendWA(e){
+  e.preventDefault();
+  const n=document.getElementById('cName').value;
+  const p=document.getElementById('cPhone').value;
+  const s=document.getElementById('cService').value;
+  const m=document.getElementById('cMsg').value;
+  const t=`*New Inquiry - SMTC Website*%0A%0A*Name:* ${encodeURIComponent(n)}%0A*Phone:* ${encodeURIComponent(p)}%0A*Service:* ${encodeURIComponent(s)}%0A*Details:* ${encodeURIComponent(m)}`;
+  window.open(`https://wa.me/971569224847?text=${t}`,'_blank');
+}
+</script>
+</body>
+</html>
